@@ -1,4 +1,4 @@
-package com.krishna.prep.practiceDays;
+package com.krishna.prep.practicedays;
 
 public class practiceDays {
     public static int countLetter(String word, char target){
